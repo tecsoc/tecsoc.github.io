@@ -10,14 +10,10 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/react": "^3.0.3",
-    "@types/react": "^18.0.21",
-    "@types/react-dom": "^18.0.6",
-    "astro": "^3.3.0",
-    "react": "^18.0.0",
-    "react-dom": "^18.0.0"
+    "astro": "7.5.3"
   },
-  "devDependencies": {
-    "bun-types": "^1.0.6"
+  "overrides": {
+    "css-select": "7.0.0",
+    "css-what": "8.1.0"
   }
 }
